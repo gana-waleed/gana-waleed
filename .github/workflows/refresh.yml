@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   cards:
+    # (only on her account: while the repository waits on another one, there is no graph of hers to draw)
+    if: github.repository_owner == 'gana-waleed'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
