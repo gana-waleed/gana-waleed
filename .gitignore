@@ -1,0 +1,4 @@
+# local only: the preview bench and the source pictures
+_preview/
+photo/
+__pycache__/
