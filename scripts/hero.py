@@ -28,7 +28,7 @@ VW, HH = W / 100, H
 BLURBS = [  # (x, y, lines): the site's .b1 .. .b4
     (14.25 * VW, .174 * HH, ["I engineer secure embedded", "systems — precise like", "machines, careful like", "guardians."]),
     (4.06 * VW, .4 * HH, ["No random bits. Clear", "architecture. Every bit", "has a purpose."]),
-    (85.94 * VW, .131 * HH, ["Computer", "Engineering", "ECU · 2027"]),
+    (85.94 * VW, .131 * HH, ["Software", "Engineering", "ECU · 2027"]),
     (75.62 * VW, .388 * HH, ["Secure, tested software", "at the intersection of", "hardware, cryptography,", "and C++."]),
 ]
 SPARKS = [(14.16, .133, 0), (85.84, .268, 1.4), (14.16, .498, 2.3), (75.66, .703, .7)]
