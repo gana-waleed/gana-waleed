@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- her portfolio's first screen, redrawn as one SVG: python scripts/hero.py -->
-<a href="https://gana-waleed.vercel.app"><img src="./hero.svg" width="100%" alt="Gana Waleed: Computer Engineering, ECU, class of 2027. Embedded systems and cybersecurity." /></a>
+<a href="https://gana-waleed.vercel.app"><img src="./hero.svg" width="100%" alt="Gana Waleed: Software Engineering, ECU, class of 2027. Embedded systems and cybersecurity." /></a>
 
 <p>
   <a href="https://gana-waleed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-gana--waleed.vercel.app-063a78?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -40,7 +40,7 @@
 
 ```yaml
 name:      Gana Waleed
-role:      Computer Engineering student @ Egyptian Chinese University, Cairo
+role:      Software Engineering student @ Egyptian Chinese University, Cairo
 class:     2027
 focus:     embedded systems & cybersecurity, from the transistor to the browser
 now:       looking for an internship in embedded systems or security
@@ -145,7 +145,7 @@ motto:     "No random bits. Every bit has a purpose."
 
 <h3><code>gana@github ~ $ ./links.sh</code></h3>
 
-<p><b>Computer Engineering · Embedded Systems · Cybersecurity</b></p>
+<p><b>Software Engineering · Embedded Systems · Cybersecurity</b></p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-gana--waleed.vercel.app-063a78?style=for-the-badge&logo=vercel&logoColor=white)](https://gana-waleed.vercel.app)
 [![Email](https://img.shields.io/badge/Email-janajanawaleed668%40gmail.com-ffc878?style=for-the-badge&logo=gmail&logoColor=10152e)](mailto:janajanawaleed668@gmail.com)

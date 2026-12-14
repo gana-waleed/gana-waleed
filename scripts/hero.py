@@ -161,7 +161,7 @@ def main():
            f'stroke-width="1.3" stroke-linecap="round"><path d="M3 9.5V8a5 5 0 0 1 10 0v1.5M3 9.5h1.6v3.5H3.6a.6.6 0 0 1-.6-.6zM13 9.5h-1.6v3.5h1a.6.6 0 0 0 .6-.6z"/></g>')
     guides = "".join(f'<rect x="{g * VW:.1f}" y="0" width="1" height="{H}" fill="rgba(150,185,255,.14)"/>' for g in GUIDES)
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Gana Waleed: Computer Engineering, ECU, class of 2027. Embedded systems and cybersecurity.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Gana Waleed: Software Engineering, ECU, class of 2027. Embedded systems and cybersecurity.">
 <title>Gana Waleed</title>
 <style>
 @font-face{{font-family:"IS";src:url({serif}) format("woff2")}}
